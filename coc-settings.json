@@ -21,11 +21,13 @@
     "nexe",
     "nocheck",
     "payloadcms",
+    "richtext",
     "strapi",
     "supabase",
     "tanstack",
     "usehooks",
     "uuidv",
+    "varlock",
     "vercel",
     "vitest",
     "webm"
